@@ -6,7 +6,7 @@
 
 What if you remember what a Pokémon looks like but forget its name? I built a Pokédex that lets you search by description, compare matches and save a collection offline.
 
-[![Pokédex showing three matches and a sourced answer for “lightning mouse-like creature”](https://raw.githubusercontent.com/YeCatherine/pokedex/main/docs/demo/02-ask.png)](https://github.com/YeCatherine/pokedex)
+[![Pokédex demo showing search by description, Pokémon stats, starter comparison and a saved collection](https://raw.githubusercontent.com/YeCatherine/pokedex/main/docs/demo/pokedex-tour.gif)](https://github.com/YeCatherine/pokedex)
 
 [Explore the code](https://github.com/YeCatherine/pokedex) · [Architecture decisions](https://github.com/YeCatherine/pokedex/blob/main/docs/architecture/decisions.md) · [Testing](https://github.com/YeCatherine/pokedex/blob/main/docs/testing.md)
 
