@@ -1,5 +1,3 @@
-## Portfolio
-
 ### [Pokédex](https://github.com/YeCatherine/pokedex) · AI search for web, mobile and desktop
 
 What if you remember what a Pokémon looks like but forget its name? I built a Pokédex that lets you search by description, compare matches and save a collection offline.
