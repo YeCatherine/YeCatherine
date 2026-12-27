@@ -1,5 +1,3 @@
-![Kate Yemelyanenka — Senior Software Engineer, Frontend Architecture and Product Engineering](./assets/profile.png)
-
 ## Portfolio
 
 ### [Pokédex](https://github.com/YeCatherine/pokedex) · AI search for web, mobile and desktop
