@@ -17,4 +17,23 @@ In the full local setup, **Ask** combines keyword and vector search. A local lan
 
 ---
 
+### [BookVerse](https://github.com/YeCatherine/bookverse) · Reading on web and phone, online or offline
+
+Start a book on the web and carry on from the same place on your phone. Highlights and notes follow you, and downloaded books open without a connection.
+
+[![BookVerse demo showing the home page, a 3D bookcase, a book sliding off the shelf and its first chapter](https://raw.githubusercontent.com/YeCatherine/bookverse/master/docs/demo/bookverse-tour.gif)](https://github.com/YeCatherine/bookverse)
+
+[Explore the code](https://github.com/YeCatherine/bookverse) · [Architecture decisions](https://github.com/YeCatherine/bookverse/blob/master/docs/decisions.md) · [Test results](https://github.com/YeCatherine/bookverse/blob/master/docs/results.md)
+
+<details>
+<summary><strong>How reading stays in sync</strong></summary>
+
+The Next.js web app and the Expo phone app share one NestJS API with a MySQL database. The phone queues changes made offline and sends them when the connection returns. If a note was changed on another device, the reader sees the conflict instead of losing text.
+
+The 3D bookcase is drawn with three.js. Without a graphics card, the page shows the covers instead.
+
+</details>
+
+---
+
 [LinkedIn](https://www.linkedin.com/in/kate-yemelyanenka/) &nbsp;·&nbsp; [All repositories](https://github.com/YeCatherine?tab=repositories)
